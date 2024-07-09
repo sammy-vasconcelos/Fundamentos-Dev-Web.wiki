@@ -1,5 +1,5 @@
 ### Aviso:
-### Não é recomendado uso de CSS inline! (Poluição de código e de difícil manutenção)
+#### Não é recomendado uso de CSS inline! (Poluição de código, difícil manutenção e alta especificidade)
 
 
 ` #
